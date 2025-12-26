@@ -83,7 +83,7 @@ function logout() {
 }
 
 function goDetail() {
-  location.href = "detail.html";
+  window.open("detail.html", "_blank");
 }
 
 function goHome() {
@@ -107,4 +107,5 @@ document.addEventListener("DOMContentLoaded", function () {
   if (localStorage.getItem("darkMode") === "true") {
     document.body.classList.add("dark");
   }
+
 });
